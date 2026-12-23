@@ -1,0 +1,21 @@
+{
+  "dataset": "synthetic_saas_churn_n1500_seed42",
+  "logistic_regression": {
+    "accuracy": 0.8213,
+    "f1": 0.5839,
+    "roc_auc": 0.8432,
+    "brier": 0.1298
+  },
+  "random_forest": {
+    "accuracy": 0.7813,
+    "f1": 0.506,
+    "roc_auc": 0.7658,
+    "brier": 0.1601
+  },
+  "keras_mlp": {
+    "accuracy": 0.808,
+    "f1": 0.5663,
+    "roc_auc": 0.8315,
+    "brier": 0.1361
+  }
+}
